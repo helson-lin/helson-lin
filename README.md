@@ -16,12 +16,12 @@
 
 ### Featured
 
-| Project | What it does | Links |
-| --- | --- | --- |
-| **[FanBar](https://github.com/helson-lin/FanBar)** | Free, open-source macOS menu bar fan control & temperature monitor (Apple Silicon & Intel) | [Website](https://getfanbar.com/?utm_source=github&utm_medium=profile) · ![Stars](https://img.shields.io/github/stars/helson-lin/FanBar?style=flat-square) |
-| **[Framecho](https://github.com/helson-lin/Framecho)** | Native macOS screenshot & screen recording studio with non-destructive editing & MCP | [Website](https://getframecho.com/?utm_source=github&utm_medium=profile) · ![Stars](https://img.shields.io/github/stars/helson-lin/Framecho?style=flat-square) |
-| **[PickUI](https://pickui.jarin.me/?utm_source=github&utm_medium=profile)** | Curated UI component libraries & design tools with real screenshots and honest notes | [中文](https://pickui.jarin.me/?utm_source=github&utm_medium=profile) · [EN](https://pickui.jarin.me/en?utm_source=github&utm_medium=profile) |
-| **[UmamiBar](https://github.com/helson-lin/umamibar)** | Lightweight native AppKit macOS menu bar client for multi-site Umami analytics | [Website](https://umamibar.jarin.me/?utm_source=github&utm_medium=profile) · ![Stars](https://img.shields.io/github/stars/helson-lin/umamibar?style=flat-square) |
+| Project | What it does | Website | Stars |
+| --- | --- | --- | :---: |
+| **[FanBar](https://github.com/helson-lin/FanBar)** | Open-source macOS menu bar fan control & temperature monitor | [getfanbar.com](https://getfanbar.com/?utm_source=github&utm_medium=profile) | ![Stars](https://img.shields.io/github/stars/helson-lin/FanBar?style=flat-square&label=%E2%98%85) |
+| **[Framecho](https://github.com/helson-lin/Framecho)** | Native macOS screenshot & screen recording studio with MCP | [getframecho.com](https://getframecho.com/?utm_source=github&utm_medium=profile) | ![Stars](https://img.shields.io/github/stars/helson-lin/Framecho?style=flat-square&label=%E2%98%85) |
+| **[PickUI](https://pickui.jarin.me/?utm_source=github&utm_medium=profile)** | Curated UI component libraries & design tools (ZH / EN) | [pickui.jarin.me](https://pickui.jarin.me/?utm_source=github&utm_medium=profile) | ![Web](https://img.shields.io/badge/web-live-123BFF?style=flat-square) |
+| **[UmamiBar](https://github.com/helson-lin/umamibar)** | Native AppKit macOS menu bar client for multi-site Umami | [umamibar.jarin.me](https://umamibar.jarin.me/?utm_source=github&utm_medium=profile) | ![Stars](https://img.shields.io/github/stars/helson-lin/umamibar?style=flat-square&label=%E2%98%85) |
 
 ### macOS Desktop Tools
 
