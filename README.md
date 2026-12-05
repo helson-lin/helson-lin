@@ -1,31 +1,44 @@
-
 ![Hey, I'm Jarin](./assets/jarin-wannan-pixel.svg)
 
+<p align="center">
+  Indie maker building native macOS apps, curated web tools, and AI-assisted dev workflows.
+</p>
+
+<p align="center">
+  <a href="https://jarin.me/en">Website</a> ·
+  <a href="https://pickui.jarin.me/?utm_source=github&utm_medium=profile">PickUI</a> ·
+  <a href="https://getfanbar.com/?utm_source=github&utm_medium=profile">FanBar</a> ·
+  <a href="https://getframecho.com/?utm_source=github&utm_medium=profile">Framecho</a> ·
+  <a href="mailto:jarinhe@proton.me">Email</a>
+</p>
 
 ---
 
-### Web Toys
+### Featured
 
-- **[SnapMail](https://snapmail.cn)** — No-signup temp email, mail lands instantly, self-destructs after 24 hours
-- **[Jarin.me](https://jarin.me/en)** — My little personal corner of the internet
+| Project | What it does | Links |
+| --- | --- | --- |
+| **[FanBar](https://github.com/helson-lin/FanBar)** | Free, open-source macOS menu bar fan control & temperature monitor (Apple Silicon & Intel) | [Website](https://getfanbar.com/?utm_source=github&utm_medium=profile) · ![Stars](https://img.shields.io/github/stars/helson-lin/FanBar?style=flat-square) |
+| **[Framecho](https://github.com/helson-lin/Framecho)** | Native macOS screenshot & screen recording studio with non-destructive editing & MCP | [Website](https://getframecho.com/?utm_source=github&utm_medium=profile) · ![Stars](https://img.shields.io/github/stars/helson-lin/Framecho?style=flat-square) |
+| **[PickUI](https://pickui.jarin.me/?utm_source=github&utm_medium=profile)** | Curated UI component libraries & design tools with real screenshots and honest notes | [中文](https://pickui.jarin.me/?utm_source=github&utm_medium=profile) · [EN](https://pickui.jarin.me/en?utm_source=github&utm_medium=profile) |
+| **[UmamiBar](https://github.com/helson-lin/umamibar)** | Lightweight native AppKit macOS menu bar client for multi-site Umami analytics | [Website](https://umamibar.jarin.me/?utm_source=github&utm_medium=profile) · ![Stars](https://img.shields.io/github/stars/helson-lin/umamibar?style=flat-square) |
 
 ### macOS Desktop Tools
 
-- **[Framecho](https://github.com/helson-lin/Framecho)** — Native macOS screenshot and screen recording app with non-destructive editing, cinematic motion, and AI-assisted editing via MCP.
-- **[Dual](https://github.com/helson-lin/Dual)** — Clone any app with a new name and identity, run as many "alt accounts" as you want · [See it in action →](http://dual.jarin.me/en)
-- **[FanBar](https://github.com/helson-lin/FanBar)** — A menu bar fan buddy that keeps your Mac cool when things heat up · [See it in action →](http://fanbar.jarin.me/)
-- **[UmamiBar](https://github.com/helson-lin/umamibar)** — A lightweight macOS menu bar client for Umami. Keep multiple websites in one popover, track traffic changes, and open a site's details without leaving your workflow.
-- **[Anneau](https://github.com/helson-lin/Anneau)** — Gesture-based app switching and quick launch, so your hands never leave the trackpad *(built on Orbit, GPL-3.0)*
+- **[Dual](https://github.com/helson-lin/Dual)** — Clone any app with a new name and identity to run multiple accounts side by side · [Website →](https://dual.jarin.me/en)
+- **[Anneau](https://github.com/helson-lin/Anneau)** — Gesture-based app switching and quick launch so your hands never leave the trackpad *(built on Orbit, GPL-3.0)*
 
-### Dev Sidekicks
+### Web & Dev Sidekicks
 
-- **[SVG Flow Diagram](https://github.com/helson-lin/svg-flow-diagram)** — Lets AI coding assistants draw their own flowcharts, Excalidraw-style, on demand
-- **[ffandown](https://github.com/helson-lin/ffandown)** — An FFmpeg-powered online video downloader
+- **[ffandown](https://github.com/helson-lin/ffandown)** — FFmpeg-powered online video downloader · [Docs →](https://ffandown.oimi.space)
+- **[SVG Flow Diagram](https://github.com/helson-lin/svg-flow-diagram)** — Lets AI coding assistants draw Excalidraw-style flowcharts on demand
+- **[SnapMail](https://snapmail.cn)** — No-signup disposable email, arrives instantly, self-destructs after 24 hours
+- **[Jarin.me](https://jarin.me/en)** — My little personal corner of the internet
 
 ---
 
 <div align="center">
 
-Currently poking around agent orchestration, AI content pipelines, and self-hosting whatever I can
+Currently exploring agent orchestration, AI content pipelines, and self-hosting whatever I can.
 
 </div>
